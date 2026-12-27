@@ -6,7 +6,7 @@
 <meta name="color-scheme" content="light dark" />
 <link rel="icon" href="data:," />
 <title>Mohamed El Sayed — Creative Developer</title>
-<meta name="description" content="Portfolio of Mohamed El Sayed — Computer Science student & Flutter developer. Creator of DeliveryFlow and Study Assistant." />
+<meta name="description" content="Portfolio of Mohamed El Sayed — developer of custom e-commerce stores with admin panels, Flutter mobile apps, Windows programs and backend systems." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700;800&family=Ms+Madi&display=swap" rel="stylesheet" />
@@ -356,9 +356,14 @@
     box-shadow:0 -22px 44px -22px rgba(0,0,0,.8), 0 30px 60px -30px rgba(0,0,0,.85);
     transition:border-color .4s;
   }
-  .card:nth-child(1){ --stick:78px; }
-  .card:nth-child(2){ --stick:94px; }
-  .card:nth-child(3){ --stick:110px; }
+  .card:nth-child(1){ --stick:70px; }
+  .card:nth-child(2){ --stick:82px; }
+  .card:nth-child(3){ --stick:94px; }
+  .card:nth-child(4){ --stick:106px; }
+  .card:nth-child(5){ --stick:118px; }
+  .card:nth-child(6){ --stick:130px; }
+  .card:nth-child(7){ --stick:142px; }
+  .card:nth-child(8){ --stick:154px; }
   .card:hover, .card.open{ border-color:rgba(211,186,127,.55); }
   .card::before{
     content:""; position:absolute; inset:0; z-index:1; background:#000; opacity:0;
@@ -428,6 +433,11 @@
   .media-df{ background:radial-gradient(120% 130% at 70% 10%, #1d3f6e 0%, #0d1830 55%, #0a0f1c 100%); }
   .media-sa{ background:radial-gradient(120% 130% at 70% 10%, #1b4f9e 0%, #0d2148 55%, #0a1128 100%); }
   .media-pf{ background:linear-gradient(150deg, #f3edde 0%, #e7ddc6 100%); }
+  .media-store{ background:radial-gradient(120% 130% at 70% 10%, #5a4310 0%, #241a06 55%, #140e03 100%); }
+  .media-restaurant{ background:radial-gradient(120% 130% at 70% 10%, #6e2418 0%, #2b0f08 55%, #180805 100%); }
+  .media-playhub{ background:radial-gradient(120% 130% at 70% 10%, #0e4d5c 0%, #06222b 55%, #031318 100%); }
+  .media-aura{ background:radial-gradient(120% 130% at 70% 10%, #3d2a6e 0%, #180f33 55%, #0d0820 100%); }
+  .media-mercato{ background:radial-gradient(120% 130% at 70% 10%, #14532d 0%, #07231a 55%, #04140e 100%); }
   /* mini site mock for the portfolio card */
   .mock{
     width:min(430px,88%); background:var(--cream-2); border-radius:10px; overflow:hidden;
@@ -612,17 +622,17 @@
     </figure>
     <div>
       <div class="who rv">Who am I?</div>
-      <h3 class="about-headline rv rv-d1">I build <em>mobile apps</em> where design meets <em>code.</em></h3>
+      <h3 class="about-headline rv rv-d1">I build <em>apps, stores &amp; systems</em> where design meets <em>code.</em></h3>
       <div class="about-cols">
-        <p class="rv rv-d1">I'm <strong>Mohamed El Sayed</strong> — a Computer Science student and Flutter developer who turns ideas into real, working apps that people rely on every day.</p>
+        <p class="rv rv-d1">I'm <strong>Mohamed El Sayed</strong> — a Computer Science student and Flutter developer who turns ideas into real, working products — mobile apps, custom e-commerce stores with their own admin programs, and Windows software people rely on every day.</p>
         <p class="rv rv-d2">I care about the details most people skip: clean structure, honest in-app diagnostics, and smooth motion — the small things that make software feel solid and trustworthy.</p>
       </div>
       <div class="facts rv rv-d2">
         <div class="fact"><small>Based in</small><span>Giza, Egypt</span></div>
-        <div class="fact"><small>Focus</small><span>Flutter / Dart</span></div>
+        <div class="fact"><small>Focus</small><span>Apps / Stores / Systems</span></div>
         <div class="fact"><small>Studying</small><span>Computer Science</span></div>
         <div class="fact"><small>Mindset</small><span>Always learning</span></div>
-        <div class="fact"><small>Projects</small><span>3 built &amp; shipped</span></div>
+        <div class="fact"><small>Projects</small><span>8 built &amp; shipped</span></div>
         <div class="fact"><small>Education</small><span>Higher Institute of CS</span></div>
       </div>
     </div>
@@ -635,12 +645,13 @@
   <div class="exp-grid">
     <div>
       <h2 class="exp-title rv"><span class="dim">My</span>Expertise</h2>
-      <p class="exp-lede rv rv-d1">I design and build mobile experiences where <em>design, code and craft</em> work as one.</p>
-      <p class="exp-sub rv rv-d2">From expressive interfaces to the logic underneath, I combine solid engineering with an eye for detail — every app ships with clean structure and a diagnostics log from day one.</p>
+      <p class="exp-lede rv rv-d1">I design and build complete products where <em>design, code and craft</em> work as one — from the storefront a customer sees to the server behind it.</p>
+      <p class="exp-sub rv rv-d2">Custom e-commerce stores with admin panels, Flutter mobile apps, Windows programs and the backend behind them. Every product ships with clean structure and a diagnostics log from day one.</p>
       <div class="chips rv rv-d2">
-        <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">C++</span>
-        <span class="chip">Java</span><span class="chip">HTML</span><span class="chip">CSS</span>
-        <span class="chip">SQL</span><span class="chip">Git</span><span class="chip">GitHub</span>
+        <span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">E-Commerce</span>
+        <span class="chip">Admin Panels</span><span class="chip">Windows Apps</span><span class="chip">Firebase</span>
+        <span class="chip">Cloudflare</span><span class="chip">SQL</span><span class="chip">HTML</span>
+        <span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Git</span>
       </div>
     </div>
     <div class="exp-rows">
@@ -649,9 +660,9 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2"/><path d="M11 18.5h2"/></svg>
         </div>
         <div>
-          <div class="exp-cat">01 / Mobile Development</div>
-          <h3 class="exp-name">Mobile App Development</h3>
-          <p class="exp-desc">Building fast, reliable Android apps with Flutter &amp; Dart — real products, shipped and used daily in the field.</p>
+          <div class="exp-cat">01 / E-Commerce</div>
+          <h3 class="exp-name">Custom E-Commerce Stores</h3>
+          <p class="exp-desc">A store built around your brand identity — not a rented template — with its own admin program on laptop and phone, so the owner changes products, prices and photos himself, any time.</p>
         </div>
         <div class="exp-arrow" aria-hidden="true">↗</div>
       </article>
@@ -660,9 +671,9 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 3 8l9 5 9-5-9-5Z"/><path d="m3 13 9 5 9-5"/></svg>
         </div>
         <div>
-          <div class="exp-cat">02 / UI &amp; UX</div>
-          <h3 class="exp-name">Interface &amp; Interaction</h3>
-          <p class="exp-desc">Clean layouts, clear hierarchy and smooth, purposeful motion — interfaces that feel alive without getting in the way.</p>
+          <div class="exp-cat">02 / Mobile Development</div>
+          <h3 class="exp-name">Mobile App Development</h3>
+          <p class="exp-desc">Fast, reliable Android apps with Flutter &amp; Dart — customer apps, courier apps and management apps, shipped and used in real daily work.</p>
         </div>
         <div class="exp-arrow" aria-hidden="true">↗</div>
       </article>
@@ -671,9 +682,9 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m8 8-5 4 5 4"/><path d="m16 8 5 4-5 4"/></svg>
         </div>
         <div>
-          <div class="exp-cat">03 / Engineering</div>
-          <h3 class="exp-name">Problem Solving &amp; Code</h3>
-          <p class="exp-desc">Strong foundations in C++ and Java — data structures, OOP and algorithms, and writing code that stays readable as it grows.</p>
+          <div class="exp-cat">03 / Windows Software</div>
+          <h3 class="exp-name">Windows Programs</h3>
+          <p class="exp-desc">Real installable Windows programs for shops and offices — management, billing and day-to-day operations, built to run all day without drama.</p>
         </div>
         <div class="exp-arrow" aria-hidden="true">↗</div>
       </article>
@@ -682,9 +693,9 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5.5" rx="8" ry="3"/><path d="M4 5.5V18.5c0 1.7 3.6 3 8 3s8-1.3 8-3V5.5"/><path d="M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
         </div>
         <div>
-          <div class="exp-cat">04 / Data</div>
-          <h3 class="exp-name">Databases &amp; Storage</h3>
-          <p class="exp-desc">Designing data models with SQL and dependable local storage, so apps stay fast, offline-friendly and trustworthy.</p>
+          <div class="exp-cat">04 / Backend &amp; Data</div>
+          <h3 class="exp-name">Backend, Servers &amp; Databases</h3>
+          <p class="exp-desc">The server behind the product: orders, prices and routing decided server-side, with Firebase and Cloudflare backends and clean SQL data models.</p>
         </div>
         <div class="exp-arrow" aria-hidden="true">↗</div>
       </article>
@@ -708,15 +719,75 @@
 
   <div class="marquee" aria-hidden="true">
     <div class="marquee-track" id="mqTrack">
-      <span>Mobile App Development</span><b>✦</b><span>Flutter</span><b>✦</b><span>Dart</span><b>✦</b><span>C++</span><b>✦</b><span>Java</span><b>✦</b><span>HTML</span><b>✦</b><span>CSS</span><b>✦</b><span>SQL</span><b>✦</b><span>Databases</span><b>✦</b><span>Git</span><b>✦</b><span>GitHub</span><b>✦</b>
+      <span>Custom E-Commerce Stores</span><b>✦</b><span>Admin Panels</span><b>✦</b><span>Flutter Apps</span><b>✦</b><span>Windows Programs</span><b>✦</b><span>Backend &amp; Servers</span><b>✦</b><span>Firebase</span><b>✦</b><span>Cloudflare</span><b>✦</b><span>SQL</span><b>✦</b><span>UI &amp; Motion</span><b>✦</b>
     </div>
   </div>
 
   <div class="cards">
+    <!-- Store + Store Manager -->
+    <article class="card rv" tabindex="0" aria-label="Store + Store Manager project">
+      <div class="card-body">
+        <div class="card-top"><span class="card-idx">/ 01</span><span class="card-year">2026</span></div>
+        <h3 class="card-name">Store + Store Manager</h3>
+        <div class="card-cat">Custom E-Commerce Store — With Admin Program</div>
+        <div class="card-details">
+          <div class="card-details-in">
+            <p class="card-desc">A complete e-commerce store built around the brand, plus its own admin program for laptop and phone: the owner adds products, changes prices and photos, and follows orders himself — no rented platform, no waiting on a developer for every small change.</p>
+            <div class="card-tags">
+              <span class="chip">E-Commerce</span><span class="chip">Admin Panel</span><span class="chip">Flutter</span><span class="chip">Firebase</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-hint">Hover / tap to explore</div>
+      </div>
+      <div class="card-media media-store">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i><em>STORE — ADMIN</em></div>
+          <div class="mock-body">
+            <div class="mock-nav"><span>PRODUCTS</span><span>PRICES</span><span>PHOTOS</span><span>ORDERS</span></div>
+            <div class="mock-big">Your Store</div>
+            <div class="mock-sub">YOUR BRAND. YOUR RULES.</div>
+            <div class="mock-row"><span>SHOP</span><span>ADMIN</span><span>ORDERS</span></div>
+            <div class="mock-dot">↗</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Private Project -->
+    <article class="card rv" tabindex="0" aria-label="Private Project project">
+      <div class="card-body">
+        <div class="card-top"><span class="card-idx">/ 02</span><span class="card-year">2026</span></div>
+        <h3 class="card-name">Private Project</h3>
+        <div class="card-cat">Restaurant System — 3 Apps + Server</div>
+        <div class="card-details">
+          <div class="card-details-in">
+            <p class="card-desc">A private restaurant ordering system: a customer app, a restaurant and owner app, and a courier app, all connected to one cloud server. Orders route to the nearest branch, receipts print automatically, and payment is cash on delivery with a delivery code.</p>
+            <div class="card-tags">
+              <span class="chip">Flutter</span><span class="chip">Cloudflare</span><span class="chip">Server</span><span class="chip">3 Apps</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-hint">Hover / tap to explore</div>
+      </div>
+      <div class="card-media media-restaurant">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i><em>PRIVATE PROJECT</em></div>
+          <div class="mock-body">
+            <div class="mock-nav"><span>CUSTOMER</span><span>BRANCH</span><span>COURIER</span><span>OWNER</span></div>
+            <div class="mock-big">Restaurant</div>
+            <div class="mock-sub">ONE SYSTEM. THREE APPS.</div>
+            <div class="mock-row"><span>ORDER</span><span>PRINT</span><span>DELIVER</span></div>
+            <div class="mock-dot">↗</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
     <!-- DeliveryFlow -->
     <article class="card rv" tabindex="0" aria-label="DeliveryFlow project">
       <div class="card-body">
-        <div class="card-top"><span class="card-idx">/ 01</span><span class="card-year">2026</span></div>
+        <div class="card-top"><span class="card-idx">/ 03</span><span class="card-year">2026</span></div>
         <h3 class="card-name">DeliveryFlow</h3>
         <div class="card-cat">Flutter App — Delivery Companion</div>
         <div class="card-details">
@@ -735,10 +806,100 @@
       </div>
     </article>
 
+    <!-- PlayHub Manager -->
+    <article class="card rv" tabindex="0" aria-label="PlayHub Manager project">
+      <div class="card-body">
+        <div class="card-top"><span class="card-idx">/ 04</span><span class="card-year">2026</span></div>
+        <h3 class="card-name">PlayHub Manager</h3>
+        <div class="card-cat">Windows Program — PlayStation Shops</div>
+        <div class="card-details">
+          <div class="card-details-in">
+            <p class="card-desc">A Windows management program for PlayStation shops: rooms and sessions timed automatically, billing calculated by the program, and the owner in control of the whole shop from one screen.</p>
+            <div class="card-tags">
+              <span class="chip">Windows</span><span class="chip">Management</span><span class="chip">Billing</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-hint">Hover / tap to explore</div>
+      </div>
+      <div class="card-media media-playhub">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i><em>PLAYHUB MANAGER</em></div>
+          <div class="mock-body">
+            <div class="mock-nav"><span>ROOMS</span><span>SESSIONS</span><span>BILLING</span><span>REPORTS</span></div>
+            <div class="mock-big">PlayHub</div>
+            <div class="mock-sub">THE SHOP, UNDER CONTROL.</div>
+            <div class="mock-row"><span>TIMER</span><span>BILL</span><span>REPORT</span></div>
+            <div class="mock-dot">↗</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Aura -->
+    <article class="card rv" tabindex="0" aria-label="Aura project">
+      <div class="card-body">
+        <div class="card-top"><span class="card-idx">/ 05</span><span class="card-year">2026</span></div>
+        <h3 class="card-name">Aura</h3>
+        <div class="card-cat">File Transfer — Android + Windows</div>
+        <div class="card-details">
+          <div class="card-details-in">
+            <p class="card-desc">Phone-to-laptop file transfer without cables: pair with a QR code or a 6-digit code, approve what you receive, and watch progress, speed and remaining time — with resume if the connection drops.</p>
+            <div class="card-tags">
+              <span class="chip">Flutter</span><span class="chip">Android</span><span class="chip">Windows</span><span class="chip">Wi-Fi</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-hint">Hover / tap to explore</div>
+      </div>
+      <div class="card-media media-aura">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i><em>AURA</em></div>
+          <div class="mock-body">
+            <div class="mock-nav"><span>PAIR</span><span>SEND</span><span>RECEIVE</span><span>HISTORY</span></div>
+            <div class="mock-big">Aura</div>
+            <div class="mock-sub">PHONE TO LAPTOP, NO CABLES.</div>
+            <div class="mock-row"><span>QR PAIR</span><span>RESUME</span><span>FAST</span></div>
+            <div class="mock-dot">↗</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
+    <!-- Mercato -->
+    <article class="card rv" tabindex="0" aria-label="Mercato project">
+      <div class="card-body">
+        <div class="card-top"><span class="card-idx">/ 06</span><span class="card-year">2026</span></div>
+        <h3 class="card-name">Mercato</h3>
+        <div class="card-cat">Mobile Game — Football Auctions</div>
+        <div class="card-details">
+          <div class="card-details-in">
+            <p class="card-desc">A football auction game: build your squad by bidding against rivals in a live auction room, with player cards, coaches and clubs — designed to play fully offline.</p>
+            <div class="card-tags">
+              <span class="chip">Flutter</span><span class="chip">Game</span><span class="chip">Offline</span>
+            </div>
+          </div>
+        </div>
+        <div class="card-hint">Hover / tap to explore</div>
+      </div>
+      <div class="card-media media-mercato">
+        <div class="mock" aria-hidden="true">
+          <div class="mock-bar"><i></i><i></i><i></i><em>MERCATO</em></div>
+          <div class="mock-body">
+            <div class="mock-nav"><span>AUCTION</span><span>SQUAD</span><span>CLUBS</span><span>COACHES</span></div>
+            <div class="mock-big">Mercato</div>
+            <div class="mock-sub">BID. WIN. BUILD YOUR SQUAD.</div>
+            <div class="mock-row"><span>AUCTION</span><span>CARDS</span><span>SQUAD</span></div>
+            <div class="mock-dot">↗</div>
+          </div>
+        </div>
+      </div>
+    </article>
+
     <!-- Study Assistant -->
     <article class="card rv" tabindex="0" aria-label="Study Assistant project">
       <div class="card-body">
-        <div class="card-top"><span class="card-idx">/ 02</span><span class="card-year">2026</span></div>
+        <div class="card-top"><span class="card-idx">/ 07</span><span class="card-year">2026</span></div>
         <h3 class="card-name">Study Assistant</h3>
         <div class="card-cat">Flutter App — Study Companion</div>
         <div class="card-details">
@@ -761,7 +922,7 @@
     <!-- Portfolio Website -->
     <article class="card rv" tabindex="0" aria-label="Portfolio website project">
       <div class="card-body">
-        <div class="card-top"><span class="card-idx">/ 03</span><span class="card-year">2026</span></div>
+        <div class="card-top"><span class="card-idx">/ 08</span><span class="card-year">2026</span></div>
         <h3 class="card-name">Portfolio Website</h3>
         <div class="card-cat">Web — This Very Site</div>
         <div class="card-details">
@@ -800,7 +961,7 @@
       <a class="contact-line" href="tel:+201557887719"><small>Phone</small>01557887719</a>
       <a class="contact-line" href="mailto:ma4670156@gmail.com"><small>Email</small>ma4670156@gmail.com</a>
     </div>
-    <p class="contact-txt rv rv-d2">Have an app idea, a project to build, or just want to talk Flutter? Find me on GitHub and LinkedIn — I read everything.</p>
+    <p class="contact-txt rv rv-d2">Need a custom e-commerce store for your brand, an app, or a Windows program for your business? Call, email, or find me on GitHub and LinkedIn — I read everything.</p>
     <div class="contact-btns rv rv-d3">
       <a class="cbtn magnetic" href="https://github.com/mohamed5946" target="_blank" rel="noopener" aria-label="Mohamed El Sayed on GitHub">
         <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.298 24 12c0-6.627-5.373-12-12-12"/></svg>
